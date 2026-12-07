@@ -1,6 +1,8 @@
 # Âmbar Residencial | Landing page
 
-**Link de teste:** ainda não publicado. A página roda só localmente por enquanto.
+**Link de teste:** https://lp-ambar.vercel.app (atualizado em 07/12/2026 às 17:47)
+
+O link de teste está fora dos buscadores (veja "Indexação").
 
 Landing page do Âmbar Residencial, na Praia das Toninhas, em Ubatuba. Realização Coli. Feita a partir do modelo da LP do Diamond Residencial, com a mesma estrutura e os mesmos componentes.
 
