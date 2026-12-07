@@ -198,7 +198,7 @@ export const ambar: Empreendimento = {
   ],
 
   rodape: {
-    creci: "[A CONFIRMAR: CRECI]",
+    creci: "CRECI 20.651",
     registro: "R3 da matrícula 56.028, Cartório de Registro de Imóveis de Ubatuba (SP). Projeto aprovado na Prefeitura de Ubatuba, SAU 6834/2021. Alvará de construção 028/2022.",
     incorporacao: "[A CONFIRMAR: razão social]",
     avisos: [

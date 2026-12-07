@@ -92,7 +92,7 @@ node scripts/teste-fluxos.mjs    # formulário, modal das plantas, tela cheia da
 
 ## O que ainda depende de confirmação
 
-Aparecem na página como marcações `[A CONFIRMAR: ...]`: razão social da incorporadora e CRECI. Também faltam definir o número de WhatsApp do comercial, os IDs de medição, o destino dos cadastros e o link do material completo.
+Aparecem na página como marcações `[A CONFIRMAR: ...]`: razão social da incorporadora. Também faltam definir o número de WhatsApp do comercial, os IDs de medição, o destino dos cadastros e o link do material completo.
 
 ## Nova LP a partir desta
 
