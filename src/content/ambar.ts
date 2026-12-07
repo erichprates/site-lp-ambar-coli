@@ -28,9 +28,8 @@ export const ambar: Empreendimento = {
   nomePartes: ["Âmbar", "Residencial"],
   nomeCurto: "Âmbar",
   local: "Praia das Toninhas, Ubatuba",
-  endereco: "Bairro das Toninhas, Ubatuba, SP",
-  enderecoPendencia: "[A CONFIRMAR: rua e número]",
-  enderecoEstruturado: { rua: "Bairro das Toninhas", cidade: "Ubatuba", uf: "SP" },
+  endereco: "Rua B, nº 114, Bairro das Toninhas, Ubatuba, SP",
+  enderecoEstruturado: { rua: "Rua B, 114, Bairro das Toninhas", cidade: "Ubatuba", uf: "SP" },
   imagemCompartilhamento: { src: "/og-ambar.jpg", alt: "Perspectiva artística da fachada do Âmbar Residencial" },
   seo: {
     titulo: "Âmbar Residencial | Apartamentos nas Toninhas, Ubatuba",
@@ -62,7 +61,7 @@ export const ambar: Empreendimento = {
     titulo: "Toninhas. Praia para todos os dias.",
     paragrafos: [
       "A Praia das Toninhas é praia de família, de surf e de trilhas, com boa estrutura de quiosques. O nome vem da toninha, golfinho comum na região.",
-      "O Âmbar Residencial fica no bairro das Toninhas, a poucas quadras da areia e a cerca de 20 minutos do centro de Ubatuba, com acessos pela Rodovia Rio-Santos.",
+      "O Âmbar Residencial fica na Rua B, no bairro das Toninhas, a poucas quadras da areia e a cerca de 20 minutos do centro de Ubatuba, com acessos pela Rodovia Rio-Santos.",
     ],
     destaques: [
       { valor: "Poucas quadras", rotulo: "até a Praia das Toninhas" },
